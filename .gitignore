@@ -1,0 +1,6 @@
+cd ~/Research/FSM_Squat_Project
+
+echo "__pycache__/" > .gitignore
+echo ".env" >> .gitignore
+echo ".vscode/" >> .gitignore
+echo "*.pyc" >> .gitignore

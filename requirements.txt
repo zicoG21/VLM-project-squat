@@ -1,0 +1,4 @@
+google-generativeai
+opencv-python
+pillow
+numpy
